@@ -1,0 +1,68 @@
+2026/12/13 00:00:11 wazuh-agent: INFO: Starting new log after rotation.
+2026/12/13 00:07:27 sca: INFO: Starting Security Configuration Assessment scan.
+2026/12/13 00:07:29 sca: INFO: Starting evaluation of policy: 'C:\Program Files (x86)\ossec-agent\ruleset\sca\cis_win11_enterprise.yml'
+2026/12/13 00:07:40 rootcheck: INFO: Starting rootcheck scan.
+2026/12/13 00:08:01 rootcheck: INFO: Ending rootcheck scan.
+2026/12/13 00:08:17 sca: INFO: Evaluation finished for policy 'C:\Program Files (x86)\ossec-agent\ruleset\sca\cis_win11_enterprise.yml'
+2026/12/13 00:08:17 sca: INFO: Security Configuration Assessment scan finished. Duration: 50 seconds.
+2026/12/13 00:09:49 wazuh-agent: INFO: (6008): File integrity monitoring scan started.
+2026/12/13 00:12:28 wazuh-agent: INFO: (6009): File integrity monitoring scan ended.
+2026/12/13 00:35:14 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/12/13 00:36:03 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/12/13 01:36:04 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/12/13 01:37:11 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/12/13 02:37:13 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/12/13 02:38:46 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/12/13 03:38:48 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/12/13 03:40:07 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/12/13 04:40:09 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/12/13 04:41:42 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/12/13 05:41:43 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/12/13 05:43:07 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/12/13 06:43:08 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/12/13 06:44:09 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/12/13 07:44:11 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/12/13 07:45:11 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/12/13 08:45:12 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/12/13 08:46:13 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/12/13 09:46:15 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/12/13 09:47:56 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/12/13 10:47:57 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/12/13 10:49:30 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/12/13 11:49:31 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/12/13 11:50:47 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/12/13 12:07:27 sca: INFO: Starting Security Configuration Assessment scan.
+2026/12/13 12:07:27 sca: INFO: Starting evaluation of policy: 'C:\Program Files (x86)\ossec-agent\ruleset\sca\cis_win11_enterprise.yml'
+2026/12/13 12:08:02 rootcheck: INFO: Starting rootcheck scan.
+2026/12/13 12:08:18 rootcheck: INFO: Ending rootcheck scan.
+2026/12/13 12:08:19 sca: INFO: Evaluation finished for policy 'C:\Program Files (x86)\ossec-agent\ruleset\sca\cis_win11_enterprise.yml'
+2026/12/13 12:08:19 sca: INFO: Security Configuration Assessment scan finished. Duration: 52 seconds.
+2026/12/13 12:12:28 wazuh-agent: INFO: (6008): File integrity monitoring scan started.
+2026/12/13 12:14:33 wazuh-agent: INFO: (6009): File integrity monitoring scan ended.
+2026/12/13 12:50:48 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/12/13 12:51:59 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/12/13 13:52:01 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/12/13 13:53:01 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/12/13 14:53:03 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/12/13 14:54:37 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/12/13 15:54:38 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/12/13 15:56:25 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/12/13 16:56:27 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/12/13 16:58:35 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/12/13 17:42:58 wazuh-agent: WARNING: Server unavailable. Setting lock.
+2026/12/13 17:42:59 wazuh-agent: WARNING: Process locked due to agent is offline. Waiting for connection...
+2026/12/13 17:43:17 wazuh-agent: INFO: Closing connection to server ([192.168.1.72]:1514/tcp).
+2026/12/13 17:43:17 wazuh-agent: INFO: Trying to connect to server ([192.168.1.72]:1514/tcp).
+2026/12/13 17:43:19 wazuh-agent: WARNING: Process locked due to agent is offline. Waiting for connection...
+2026/12/13 17:43:25 wazuh-agent: WARNING: Process locked due to agent is offline. Waiting for connection...
+2026/12/13 17:43:42 wazuh-agent: INFO: (4102): Connected to the server ([192.168.1.72]:1514/tcp).
+2026/12/13 17:43:42 wazuh-agent: INFO: Server responded. Releasing lock.
+2026/12/13 17:43:44 wazuh-agent: INFO: Agent is now online. Process unlocked, continuing...
+2026/12/13 17:43:45 wazuh-agent: INFO: Agent is now online. Process unlocked, continuing...
+2026/12/13 17:43:46 wazuh-agent: INFO: Agent is now online. Process unlocked, continuing...
+2026/12/13 17:58:37 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/12/13 17:59:58 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/12/13 18:59:59 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/12/13 19:00:55 wazuh-modulesd:syscollector: INFO: Evaluation finished.
+2026/12/13 20:00:56 wazuh-modulesd:syscollector: INFO: Starting evaluation.
+2026/12/13 20:01:53 wazuh-modulesd:syscollector: INFO: Evaluation finished.
