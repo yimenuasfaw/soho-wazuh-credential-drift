@@ -1,0 +1,3 @@
+2026/12/14 04:13:40 wazuh-analysisd: INFO: Rule tree threshold 'analysisd.rule_tree_memory_warning' set to 65082528 nodes: 25% of 7944 MiB of physical memory, 32 bytes per node.
+exit=0
+Mon Dec 14 04:14:37 UTC 2026
